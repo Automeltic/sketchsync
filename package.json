@@ -1,0 +1,30 @@
+{
+  "name": "sketchsync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time collaborative whiteboard for distributed teams",
+  "license": "MIT",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "lint": "npm run lint -w server && npm run lint -w client",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client",
+    "test": "npm test -w server",
+    "test:server": "npm test -w server",
+    "test:e2e": "echo 'e2e placeholder - run with playwright if installed'"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true
+  }
+}

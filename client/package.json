@@ -1,0 +1,12 @@
+{
+  "name": "@sketchsync/client",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "echo 'no client lint yet'",
+    "typecheck": "echo 'no client typecheck yet'"
+  }
+}
